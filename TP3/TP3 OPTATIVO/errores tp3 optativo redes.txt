@@ -1,0 +1,15 @@
+Error 1: PC1 dentro de la red 200.20.120.64 no tiene asignada IPV4, por lo que si hacemos ping desde PC1 hacia otra PC mediante IPV4 no dará respuesta, mientras que si lo hacemos mediante IPV6 si porque si la tiene asignada.
+
+Error 2: PC2 dentro de la red 200.20.120.64 tiene asignada como IPV4: 200.20.120.61. Esto es incorrecto porque las IPs utilizables son a partir de 200.20.120.66, ya que la primera se reserva para la red y la segunda para el router.
+
+Error 3: El gateway de la PC3 dentro de la red 150.30.100.0 está asinado como: 150.30.100.2. Esto es incorrecto ya que, el gateway en IPV4 lleva la dirección del router de esa red; debería ser 150.30.100.1.
+
+Error 4: PC7 dentro de la red 150.30.100.0 no tiene gateway ni IPV4 asignada.
+
+Error 5: El router 2 no está conectado al router 1, por lo que no se pueden mandar mensajes desde ninguna de las PCs de una red hacia las de la otra. Se soluciona agregando una entrada a la tabla de ruteo.
+
+Error 6: El router 1 no tiene una conexión con el router 3, por lo que las PCs de la red 200.20.120.64 no pueden ver al servidor. Se soluciona agregando una entrada a la tabla de ruteo.
+
+
+
+
